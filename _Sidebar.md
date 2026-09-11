@@ -5,6 +5,7 @@
 ### User guides
 - [Getting started](userguide-getting-started)
 - [Broadcast modes](userguide-broadcast-modes)
+- [Stream widgets](userguide-stream-widgets)
 - [Player](userguide-player)
 - [GM](userguide-gm)
 - [Settings](userguide-settings)
@@ -14,3 +15,4 @@
 - [Blacksmith sockets](architecture-blacksmith-sockets)
 - [Broadcast](architecture-broadcast)
 - [Performance](architecture-performance)
+- [Stream widgets](architecture-stream-widgets)

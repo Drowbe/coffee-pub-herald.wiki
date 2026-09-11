@@ -13,6 +13,7 @@ Foundry VTT **v13 and v14**.
 - **[Getting started](userguide-getting-started)** — the first five minutes: pick a camera user, log it in, see a picture.
 - **[Broadcast modes](userguide-broadcast-modes)** — the nine ways the camera can follow the action, and when each one is the right pick.
 - **[Settings](userguide-settings)** — every setting by its on-screen name.
+- **[Stream overlay](userguide-stream-widgets)** — MVP leaderboard on Foundry's `/stream` page, captured by Coffee Pub Studio.
 - **[GM guide](userguide-gm)** — running a session with a camera: the View Mode menu, the Tools menu, combat.
 - **[Player guide](userguide-player)** — what players see, and what the camera does with their view.
 
@@ -23,6 +24,7 @@ Foundry VTT **v13 and v14**.
 ## For developers
 
 - **[Broadcast architecture](architecture-broadcast)** — how the feature is built and why.
+- **[Stream widgets](architecture-stream-widgets)** — overlays on `/stream` that Studio crops into OBS sources, and the crop contract they must keep.
 - **[Blacksmith APIs](architecture-blacksmith-integration)** — which Blacksmith surfaces Herald consumes, and the contract changes every consumer needs to know.
 - **[Blacksmith sockets](architecture-blacksmith-sockets)** — socket lifetime and the absent unregister API.
 - **[Performance](architecture-performance)** — memory, hot paths, and hook-context cleanup.
