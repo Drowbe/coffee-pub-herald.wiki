@@ -24,7 +24,7 @@ Foundry VTT **v13 and v14**.
 ## For developers
 
 - **[Broadcast architecture](architecture-broadcast)** — how the feature is built and why.
-- **[Stream widgets](architecture-stream-widgets)** — overlays on `/stream` that Studio crops into OBS sources, and the crop contract they must keep.
+- **[Stream widgets](architecture-stream-widgets)** — Blacksmith tool windows on `/stream` that Studio crops into OBS sources, default Auto-Hide chrome, and the crop contract they must keep.
 - **[Blacksmith APIs](architecture-blacksmith-integration)** — which Blacksmith surfaces Herald consumes, and the contract changes every consumer needs to know.
 - **[Blacksmith sockets](architecture-blacksmith-sockets)** — socket lifetime and the absent unregister API.
 - **[Performance](architecture-performance)** — memory, hot paths, and hook-context cleanup.
