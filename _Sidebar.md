@@ -16,3 +16,4 @@
 - [Broadcast](architecture-broadcast)
 - [Performance](architecture-performance)
 - [Stream widgets](architecture-stream-widgets)
+- [Studio integration](architecture-studio-integration)
